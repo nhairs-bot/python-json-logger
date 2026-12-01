@@ -2,6 +2,9 @@ name: Benchmark JSON formatters
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - calm-badger/T0095/benchmark-run
 
 permissions:
   contents: read
